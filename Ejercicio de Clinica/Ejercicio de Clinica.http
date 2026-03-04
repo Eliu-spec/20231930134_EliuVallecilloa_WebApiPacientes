@@ -1,0 +1,6 @@
+@Ejercicio_de_Clinica_HostAddress = http://localhost:5271
+
+GET {{Ejercicio_de_Clinica_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
